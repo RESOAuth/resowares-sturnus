@@ -1,0 +1,8 @@
+* text=auto
+*.step binary
+*.zip binary
+*.png binary
+*.pdf binary
+*.csv -text whitespace=cr-at-eol
+*.kicad_pcb -text
+*.kicad_sch -text

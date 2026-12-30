@@ -1,0 +1,15 @@
+Sturnus v0.1   |   Component-side coordinates in mm from upper left
+69 placement datums match assembly/parts.csv
+J5   |   GND, OLED_3V3, SCL, SDA   |   2.54 pitch
+SW2  |   LEFT    |   centre 22.50, 62.25
+SW3  |   RIGHT   |   centre 37.50, 62.25
+SW4  |   OK      |   centre 52.50, 62.25
+SW5  |   BACK    |   centre 67.50, 62.25
+OLED-096.wrl
+  X 31.50 to 58.50   |   Y 23.70 to 50.70
+  Board underside 10.85 above main PCB   |   Gap to switch bodies 8.55
+OLED-130.wrl
+  X 27.30 to 62.70   |   Y 23.00 to 56.50
+  Board underside 10.85 above main PCB   |   Gap to switch bodies 2.75
+Nominal outline comparison only. Check the actual display, pin height,
+protruding parts, keycaps and enclosure on a physical assembly.

@@ -1,0 +1,5 @@
+Gerber job   |   4 copper, 2 mask, 2 legend and 1 profile, all metric
+PTH drill    |   189 distinct positions
+NPTH drill    |   4 distinct positions
+Top paste    |   All 46 component references match the SMD position file
+Review the SMA connectors, orientation and QFN stencil with the assembler.

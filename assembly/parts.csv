@@ -1,0 +1,70 @@
+Reference,Value,KiCad footprint,Centre or datum X (mm),Y (mm),Angle (deg)
+H1,M2.5,MountingHole:MountingHole_2.7mm_M2.5,10,4,0
+H2,M2.5,MountingHole:MountingHole_2.7mm_M2.5,80,4,0
+H3,M2.5,MountingHole:MountingHole_2.7mm_M2.5,80,64,0
+H4,M2.5,MountingHole:MountingHole_2.7mm_M2.5,13,64,0
+J1,TX / 50R,Connector_Coaxial:SMA_Amphenol_132289_EdgeMount,3.05,11.5,180
+J2,ANT / 50R,Connector_Coaxial:SMA_Amphenol_132289_EdgeMount,86.95,11.5,0
+U1,ADL5920ACPZ,Package_DFN_QFN:QFN-32-1EP_5x5mm_P0.5mm_EP3.1x3.1mm_ThermalVias,45,13.9375,0
+C1,10n,Capacitor_SMD:C_0402_1005Metric,39.3,11.5,0
+C2,10n,Capacitor_SMD:C_0402_1005Metric,50.7,11.5,0
+C3,100n,Capacitor_SMD:C_0201_0603Metric,41.35,13.4375,-90
+C4,100n,Capacitor_SMD:C_0201_0603Metric,48.65,13.4375,90
+C5,100p,Capacitor_SMD:C_0402_1005Metric,40.96,15.9,180
+C6,100n,Capacitor_SMD:C_0402_1005Metric,40.96,17.1,180
+C7,100p,Capacitor_SMD:C_0402_1005Metric,45.38,18.8,-90
+C8,100n,Capacitor_SMD:C_0402_1005Metric,46.45,18.8,-90
+C9,100p,Capacitor_SMD:C_0402_1005Metric,49.04,16,0
+C10,100n,Capacitor_SMD:C_0402_1005Metric,49.04,17.2,0
+C11,1n,Capacitor_SMD:C_0402_1005Metric,42.8,18.02,-90
+C12,1n,Capacitor_SMD:C_0402_1005Metric,47.65,17.98,-90
+C13,4u7,Capacitor_SMD:C_0603_1608Metric,44.1,19.31,-90
+R1,3k60,Resistor_SMD:R_0603_1608Metric,50.4,19,180
+R2,2k43,Resistor_SMD:R_0603_1608Metric,50.4,20.8,0
+R3,4k70,Resistor_SMD:R_0603_1608Metric,31.4,16.5,-90
+R4,6k80,Resistor_SMD:R_0603_1608Metric,31.4,20,-90
+C14,1n,Capacitor_SMD:C_0402_1005Metric,29.7,20,-90
+R5,4k70,Resistor_SMD:R_0603_1608Metric,36.4,16.5,-90
+R6,6k80,Resistor_SMD:R_0603_1608Metric,36.4,20,-90
+C15,1n,Capacitor_SMD:C_0402_1005Metric,34.7,20,-90
+TP1,TEMP,TestPoint:TestPoint_Pad_D1.0mm,38.8,14.25,0
+TP2,VRMS_F,TestPoint:TestPoint_Pad_D1.0mm,29.1,15.7,0
+TP3,VRMS_R,TestPoint:TestPoint_Pad_D1.0mm,34.1,15.7,0
+C28,OPTION,Capacitor_THT:C_Disc_D3.0mm_W1.6mm_P2.50mm,41.95,21.93,180
+C29,OPTION,Capacitor_THT:C_Disc_D3.0mm_W1.6mm_P2.50mm,47.22,21.93,180
+J3,XIAO D0-D6,Connector_PinSocket_2.54mm:PinSocket_1x07_P2.54mm_Vertical,2.54,43.62,90
+J4,XIAO 5V-D7,Connector_PinSocket_2.54mm:PinSocket_1x07_P2.54mm_Vertical,2.54,28.38,90
+J5,OLED 128x64 I2C,Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Vertical,41.19,25,90
+R7,4k70,Resistor_SMD:R_0603_1608Metric,52.7,24.3,0
+R8,4k70,Resistor_SMD:R_0603_1608Metric,52.7,26.1,0
+C17,4u7,Capacitor_SMD:C_0603_1608Metric,37.4,25,0
+J6,LiPo 1S,Connector_JST:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal,4.7,61.1,0
+J7,XIAO BAT pads,Connector_Wire:SolderWire-0.25sqmm_1x02_P4.2mm_D0.65mm_OD1.7mm,3.2,50.4,0
+SW2,LEFT,Button_Switch_THT:SW_PUSH_6mm_H7.3mm,19.25,60,0
+SW3,RIGHT,Button_Switch_THT:SW_PUSH_6mm_H7.3mm,34.25,60,0
+SW4,OK,Button_Switch_THT:SW_PUSH_6mm_H7.3mm,49.25,60,0
+SW5,BACK,Button_Switch_THT:SW_PUSH_6mm_H7.3mm,64.25,60,0
+SW1,EG2219,Button_Switch_THT:SW_E-Switch_EG2219_DPDT_Angled,84,40,90
+R9,100k,Resistor_SMD:R_0603_1608Metric,78,35,-90
+R10,100k,Resistor_SMD:R_0603_1608Metric,78,39,-90
+U2,TPS22918DBVR,Package_TO_SOT_SMD:SOT-23-6,74,46.5,0
+C18,1n,Capacitor_SMD:C_0603_1608Metric,77.8,47.5,0
+C19,10u,Capacitor_SMD:C_0805_2012Metric,70,46,-90
+C20,10u,Capacitor_SMD:C_0805_2012Metric,75.35,42.65,180
+U3,TPS61023DRLR,Package_TO_SOT_SMD:SOT-563,68,38.7,180
+L1,1uH,Inductor_SMD:L_Coilcraft_XAL4020-XXX,63.55,38.7,0
+C21,10u,Capacitor_SMD:C_0805_2012Metric,71.2,40,90
+C22,22u,Capacitor_SMD:C_0805_2012Metric,66.85,42.95,-90
+C23,22u,Capacitor_SMD:C_0805_2012Metric,64.55,42.95,-90
+R11,787k,Resistor_SMD:R_0603_1608Metric,68.4,36.4,0
+R12,100k,Resistor_SMD:R_0603_1608Metric,71.7,36.4,0
+U4,TPS7A2050PDBVR,Package_TO_SOT_SMD:SOT-23-5,65.4,26.7,180
+C24,2u2,Capacitor_SMD:C_0603_1608Metric,69.1,26.7,90
+C25,4u7,Capacitor_SMD:C_0603_1608Metric,61.9,26.7,90
+U5,TPS7A2033PDBVR,Package_TO_SOT_SMD:SOT-23-5,65.4,32.7,180
+C26,2u2,Capacitor_SMD:C_0603_1608Metric,69.1,32.7,90
+C27,4u7,Capacitor_SMD:C_0603_1608Metric,61.9,32.7,90
+TP4,RF_5V,TestPoint:TestPoint_Pad_D1.0mm,59.7,27.45,0
+TP5,OLED_3V3,TestPoint:TestPoint_Pad_D1.0mm,59.7,33.45,0
+TP6,BOOST,TestPoint:TestPoint_Pad_D1.0mm,74.3,36.4,0
+TP7,GND,TestPoint:TestPoint_Pad_D1.0mm,74.3,39,0
